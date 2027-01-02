@@ -69,6 +69,11 @@ The planned regular release assets are:
 
 These names are **not download availability claims**. Both packages and their SHA-256 checksums will be published only after building and accepting the matching Windows outputs. Until then, the [Releases page](https://github.com/N0M4Dcode/Dirt-Town-ServerManager-In-game-Browser/releases) remains authoritative for downloads.
 
+## Discord invite
+https://discord.gg/m4Y8YWtXzs
+for general chat and issue reports. 
+**Remember** to have screenshots and logs of any issue you have with any of my apps
+
 ## Credits
 
 - **N0M4Dcode** — Windows Manager, UX, content preparation and integration.
